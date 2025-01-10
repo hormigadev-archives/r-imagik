@@ -1,0 +1,13 @@
+[package]
+name = "r-imagik"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+colored = "2.0"
+clap = "3.0"
+dotenv = "0.15"
+webp = "0.2"
+image = "0.23"
+chrono = "0.4"
